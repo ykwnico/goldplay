@@ -15,7 +15,7 @@
     --color-gray: #2A2A2A;
     --color-surface: #2A2A35;
     
-    --font-size-h1: 40px;    
+    --font-size-h1: 64px;    
     --font-size-h2: 35px;    
     --font-size-h3: 30px;    
     --font-size-h4: 25px;    
@@ -41,6 +41,7 @@ h1 span{
 
 main p{
     color: var(--color-foreground);
-    font-size: var(--font-body);
+    font-size: var(--font-size-body);
     font-family: var(--font-body);
+    width: 480px;
 }
